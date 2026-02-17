@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "name": "Toshiba",
+        "price": "$900",
+        "storage": "1TB"
+    },
+    {
+        "id": 2,
+        "name": "Dell",
+        "price": "$800",
+        "storage": "512GB"
+    },
+    {
+        "id": 3,
+        "name": "HP",
+        "price": "$700",
+        "storage": "256GB"
+    },
+    {
+        "id": 4,
+        "name": "Lenovo",
+        "price": "$600",
+        "storage": "128GB"
+    },
+    {
+        "id": 5,
+        "name": "Acer",
+        "price": "$500",
+        "storage": "256GB"
+    },
+    {
+        "id": 6,
+        "name": "Asus",
+        "price": "$400",
+        "storage": "512GB"
+    },
+    {
+        "id": 7,
+        "name": "Samsung",
+        "price": "$300",
+        "storage": "256GB"
+    },
+    {
+        "id": 8,
+        "name": "Mac",
+        "price": "$1000",
+        "storage": "128GB"
+    },
+    {
+        "id": 9,
+        "name": "Microsoft",
+        "price": "$560",
+        "storage": "512GB"
+    },
+    {
+        "id": 10,
+        "name": "Razer",
+        "price": "$500",
+        "storage": "256GB"
+    }
+]
